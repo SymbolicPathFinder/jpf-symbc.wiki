@@ -1,6 +1,7 @@
 # Symbolic PathFinder Documentation (old)
 
-<img src="https://github.com/SymbolicPathFinder/jpf-symbc/tree/master/doc/SymExe.png" width="84" height="84">
+
+![Figure 1: Example symbolic execution](https://github.com/SymbolicPathFinder/jpf-symbc/tree/master/doc/SymExe.png)
 
 Symbolic PathFinder (SPF) performs symbolic execution of Java bytecode programs. One of the main applications is automated generation of test inputs that obtain high coverage (e.g. path coverage) of code. Other applications include error detection in concurrent programs that take inputs from unbounded domains and lightweight theorem proving.
 
