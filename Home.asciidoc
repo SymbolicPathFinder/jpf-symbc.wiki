@@ -22,7 +22,7 @@ Test input generation for Java container classes, NASA guidance navigation and c
 
 == Other info ==
 
-    * [wiki:projects/jpf-symbc/doc Tool Documentation] -- documentation for Symbolic PathFinder
+    * [wiki:documentation Tool Documentation] -- documentation for Symbolic PathFinder
 
     * [http://ti.arc.nasa.gov/m/profile/pcorina/papers/fp047-pasareanu.pdf Combining Unit-level Symbolic Execution and System-level Concrete Execution for Testing NASA Software] (paper published in ISSTA 2008 proceedings) -- describes Symbolic PathFinder
 
