@@ -109,6 +109,10 @@ symbolic.dp=cvc3
 
 symbolic.dp=cvc3bitvec
 
+symbolic.dp=z3
+
+symbolic.dp=z3bitvec
+
 symbolic.dp=no_solver (explores an over-approximation of program paths; similar to a CFG traversal)
 
  * A new option was added to implement lazy initialization (see [TACAS'03] paper)
