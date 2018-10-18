@@ -1,10 +1,6 @@
 # Symbolic PathFinder Documentation (old)
 
 
-![Figure 1: Example symbolic execution](https://github.com/SymbolicPathFinder/jpf-symbc/tree/master/doc/SymExe.png)
-
-![Example](https://github.com/SymbolicPathFinder/jpf-symbc/tree/master/doc/SymExe.png)
-
 Symbolic PathFinder (SPF) performs symbolic execution of Java bytecode programs. One of the main applications is automated generation of test inputs that obtain high coverage (e.g. path coverage) of code. Other applications include error detection in concurrent programs that take inputs from unbounded domains and lightweight theorem proving.
 
 SPF combines symbolic execution with model checking and constraint solving for test input generation. In this tool, programs are executed on symbolic inputs that cover all possible concrete inputs. Values of variables are represented as numeric expressions and constraints, generated from analysis of the code structure. These constraints are then solved to generate test inputs guaranteed to reach that part of code.
