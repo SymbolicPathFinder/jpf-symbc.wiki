@@ -1,4 +1,4 @@
-== Symbolic PathFinder: Tool Documentation ==
+# Symbolic PathFinder: Tool Documentation 
 
 [[Image(SymExe.PNG)]]
 
@@ -8,7 +8,7 @@ SPF combines symbolic execution with model checking and constraint solving for t
 
 For example, in the figure, the path condition (PC) is initially true. If the program takes the if statement's then branch, the path condition will be X<Y. If the program takes the if statement's else branch, the path condition will be X≥Y. 
 
-== Implementation ==
+# Implementation 
 
 Symbolic execution is implemented by a "non-standard" interpretation of bytecodes. The symbolic information is propagated via attributes associated with program variables, operands, etc. Symbolic execution can start from any point in the program and it can perform mixed concrete/symbolic execution. State matching is usually turned off during symbolic execution. 
 
@@ -35,11 +35,11 @@ SPF uses the following constraint solvers/decision procedures:
  * [http://cs.nyu.edu/acsys/cvc3/ CVC3] for real and integer linear arithmetic and also for bit vector operations.
 
 
-== Instructions ==
+# Instructions
 
 To run SPF, the user needs to download jpf-core and jpf-symbc (default branches, or v6 branches for both) and set-up .jpf/site.properties (see main documentation). Make sure that the site.properties file contains the following lines:
 
-# modify to point to the location of jpf-symbc on your computer
+* modify to point to the location of jpf-symbc on your computer
 
 jpf-symbc = ${user.home}/workspace/jpf-symbc
 
@@ -50,7 +50,7 @@ The user then creates a *.jpf configuration file which specifies, among other th
 
  * Here is an example of a JPF run configuration ([http://babelfish.arc.nasa.gov/trac/jpf/attachment/wiki/projects/jpf-symbc/doc/Example.jpf Example.jpf]). It enables symbolic execution of method "test" in main class [http://babelfish.arc.nasa.gov/trac/jpf/attachment/wiki/projects/jpf-symbc/doc/Example.java Example.java], where first argument is symbolic, and second argument is concrete. 
 
-== Options ==
+# Options 
 
 We explain now in more detail the various options that can be used in a .jpf configuration file. Below, the fully qualified name specifies the package, class, inner class etc., e.g. "package_name.class_name$inner_class_name.method_name" 
 
@@ -60,37 +60,37 @@ classpath=<your class path>
 
 symbolic.method= <fully qualified name>.test(sym#con)
 
-# peer packages used by SPF; not mandatory: already set-up in jpf-symbc 
+* peer packages used by SPF; not mandatory: already set-up in jpf-symbc 
 
 peer_packages= gov.nasa.jpf.symbc,${peer_packages}
 
-# replace standard execution with symbolic execution; not mandatory: already set-up in jpf-symbc
+* replace standard execution with symbolic execution; not mandatory: already set-up in jpf-symbc
 
 vm.insn_factory.class=gov.nasa.jpf.symbc.SymbolicInstructionFactory
 
-# listener to print information (PCs, test cases) about symbolic run
+* listener to print information (PCs, test cases) about symbolic run
 
 listener = gov.nasa.jpf.symbc.SymbolicListener
 
-# listener to print test sequences
+* listener to print test sequences
 
 listener = gov.nasa.jpf.symbc.sequences.SymbolicSequenceListener
 
 # The following JPF options are usually used for SPF as well:
 
-# no state matching; not mandatory: already set-up in jpf-symbc
+* no state matching; not mandatory: already set-up in jpf-symbc
 
 vm.storage.class=nil
 
-# instruct jpf to not stop at first error
+* instruct jpf to not stop at first error
 
 search.multiple_errors=true
 
-# specify the search strategy (default is DFS)
+* specify the search strategy (default is DFS)
 
 search.class = .search.heuristic.BFSHeuristic
 
-# limit the search depth (number of choices along the path)
+* limit the search depth (number of choices along the path)
 
 search.depth_limit = 10
 
