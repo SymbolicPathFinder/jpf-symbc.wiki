@@ -1,4 +1,4 @@
-== Symbolic PathFinder -- Tool Documentation ==
+== Symbolic PathFinder: Tool Documentation ==
 
 [[Image(SymExe.PNG)]]
 
