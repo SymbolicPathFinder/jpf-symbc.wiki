@@ -1,4 +1,4 @@
-# Symbolic PathFinder Documentation (old)
+# Symbolic PathFinder Documentation (under construction)
 
 
 Symbolic PathFinder (SPF) performs symbolic execution of Java bytecode programs. One of the main applications is automated generation of test inputs that obtain high coverage (e.g. path coverage) of code. Other applications include error detection in concurrent programs that take inputs from unbounded domains and lightweight theorem proving.
@@ -49,7 +49,60 @@ The user then creates a *.jpf configuration file which specifies, among other th
 
  * Here is an example of a JPF run configuration ([http://babelfish.arc.nasa.gov/trac/jpf/attachment/wiki/projects/jpf-symbc/doc/Example.jpf Example.jpf]). It enables symbolic execution of method "test" in main class [http://babelfish.arc.nasa.gov/trac/jpf/attachment/wiki/projects/jpf-symbc/doc/Example.java Example.java], where first argument is symbolic, and second argument is concrete. 
 
-# Options 
+# Example configuration
+
+Here is an example configuration that can be used to run the SPF tool
+
+target=test.Main
+
+classpath=/.. path to your class example: test.Main.class
+
+sourcepath=/.. path to the source of your example: test/Main.java
+
+* specify the decision procedure to use
+
+symbolic.dp=z3bitvector
+
+symbolic.bvlength=64
+
+* specify various min max values
+
+symbolic.min_int=-100
+
+symbolic.max_int=100
+
+symbolic.min_double=-100.0
+
+symbolic.max_double=100.0
+
+* print some debug information
+
+symbolic.debug=true
+
+* specify some search limit
+
+search.depth_limit=15
+
+* handling symbolic arrays
+
+symbolic.lazy=on
+
+symbolic.arrays=true
+
+* specify string analysis
+
+symbolic.strings = true
+
+symbolic.string_dp=ABC
+
+or 
+
+symbolic.string_dp=z3str
+
+symbolic.string_dp_timeout_ms=3000
+
+
+# Options (old)
 
 We explain now in more detail the various options that can be used in a .jpf configuration file. Below, the fully qualified name specifies the package, class, inner class etc., e.g. "package_name.class_name$inner_class_name.method_name" 
 
