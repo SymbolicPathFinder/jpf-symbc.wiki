@@ -128,8 +128,6 @@ listener = gov.nasa.jpf.symbc.SymbolicListener
 
 listener = gov.nasa.jpf.symbc.sequences.SymbolicSequenceListener
 
-# The following JPF options are usually used for SPF as well:
-
 * no state matching; not mandatory: already set-up in jpf-symbc
 
 vm.storage.class=nil
