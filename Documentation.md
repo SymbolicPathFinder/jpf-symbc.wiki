@@ -152,7 +152,7 @@ search.depth_limit = 10
 symbolic.method=<list of methods to be executed symbolically separated by ",">
 
 
- * You can pick which decision procedure to choose (if unspecified, choco is used as default):
+ * You can pick which decision procedure to choose (if unspecified, z3 is used as default):
 
 symbolic.dp=choco
 
@@ -173,7 +173,6 @@ symbolic.dp=no_solver (explores an over-approximation of program paths; similar 
 symbolic.lazy=on
 
 (default is off)
--- for now it is incompatible with Strings
 
  * New options have been added, to specify min/max values for symbolic variables and also to give the default for don't care values.
 
