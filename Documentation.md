@@ -23,9 +23,13 @@ The current implementation handles the following:
 
  * Mixed symbolic/concrete execution mode 
 
+ * Symbolic arrays
+
  * Inputs of type String -- work in progress
 
 SPF uses the following constraint solvers/decision procedures:
+
+ * Z3, Z3bitvector (both incremental and not incremental)
 
  * [http://www.emn.fr/z-info/choco-solver/ Choco] (pure Java) for linear/non-linear integer/real constraints.
 
