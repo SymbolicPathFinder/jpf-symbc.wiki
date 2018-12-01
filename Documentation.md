@@ -101,6 +101,19 @@ symbolic.string_dp=z3str
 
 symbolic.string_dp_timeout_ms=3000
 
+# Example configuration for incremental solving
+
+symbolic.dp=z3bitvectorinc
+
+or
+
+symbolic.dp=z3inc
+
+The following two options are mandatory:
+
+symbolic.optimizechoices=false
+
+listener = gov.nasa.jpf.symbc.numeric.solvers.IncrementalListener
 
 # Options (old)
 
