@@ -36,18 +36,18 @@ SPF uses the following constraint solvers/decision procedures:
 
 # Instructions
 
-To run SPF, the user needs to download jpf-core and jpf-symbc (default branches, or v6 branches for both) and set-up .jpf/site.properties (see main documentation). Make sure that the site.properties file contains the following lines:
+To run SPF, the user needs to download jpf-core and jpf-symbc (default branches) and create .jpf/site.properties in home directory (see also documentation for jpf-core). Make sure that the site.properties file contains the following lines:
 
-* modify to point to the location of jpf-symbc on your computer
+* modify to point to the location of jpf-core and jpf-symbc on your computer
+
+jpf-core = ${user.home}/workspace/jpf-core
 
 jpf-symbc = ${user.home}/workspace/jpf-symbc
 
-extensions+=,${jpf-symbc}
+extensions=${jpf-core},${jpf-symbc}
 
 
 The user then creates a *.jpf configuration file which specifies, among other things, which method to execute symbolically and which method arguments are symbolic/concrete. Globals (i.e. fields) can also be specified to be symbolic, via special annotations; annotations are also used to specify preconditions (see src/tests/ExSymExePrecondAndMath.java). 
-
- * Here is an example of a JPF run configuration ([http://babelfish.arc.nasa.gov/trac/jpf/attachment/wiki/projects/jpf-symbc/doc/Example.jpf Example.jpf]). It enables symbolic execution of method "test" in main class [http://babelfish.arc.nasa.gov/trac/jpf/attachment/wiki/projects/jpf-symbc/doc/Example.java Example.java], where first argument is symbolic, and second argument is concrete. 
 
 # Example configuration
 
