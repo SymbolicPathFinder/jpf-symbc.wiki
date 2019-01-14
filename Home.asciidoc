@@ -32,9 +32,9 @@ Test input generation for Java container classes, NASA guidance navigation and c
 
     * [https://code.google.com/p/green-solver/ Green Solver] SPF uses the Green Solver -- Universal SAT/SMT solver
     
-    * Coral and dReal -- SPF uses Coral and dReal for solving non-linear floating-point constraints (email corina.s.pasareanu@nasa.gov for details)
+    * Coral and dReal -- SPF uses Coral and dReal for solving non-linear floating-point constraints 
 
-    * Probabilistic SPF -- SPF supports probabilistic symbolic execution using Latte and qCoral for model counting (email corina.s.pasareanu@nasa.gov for details)
+    * Probabilistic SPF -- SPF supports probabilistic symbolic execution using Latte and qCoral for model counting 
 
     * [http://javapathfinder.sourceforge.net/events/JPF-workshop-050108/SymbolicJPF08.pdf Symbolic PathFinder] (presentation given at JPF workshop, MSR, ISSTA 2008)
 
